@@ -44,13 +44,13 @@ body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 f
 .word-progress-target { position: absolute; height: 100%; }
 .word-progress-gap {
   left: var(--target);
-  width: max(.75rem, calc(var(--written) - var(--target)));
+  width: max(4px, calc(var(--written) - var(--target)));
   background: #17804b;
 }
 #word-progress-bar[data-behind] .word-progress-gap {
   left: auto;
   right: calc(100% - var(--target));
-  width: max(.75rem, calc(var(--target) - var(--written)));
+  width: max(4px, calc(var(--target) - var(--written)));
   background: repeating-linear-gradient(135deg, #f8d68e 0 3px, #a4530d 3px 5px);
 }
 #word-progress-bar[data-on-pace] .word-progress-gap { display: none; }
@@ -59,16 +59,15 @@ body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 f
   top: -.2rem;
   bottom: -.2rem;
   left: var(--target);
-  width: 2px;
+  width: 1px;
   transform: translateX(-50%);
   background: var(--text);
-  box-shadow: 0 0 0 1px #fff;
 }
 #word-progress-pace::before {
   content: "";
   display: inline-block;
   height: .8em;
-  border-left: 2px solid var(--text);
+  border-left: 1px solid var(--text);
   margin-right: .4em;
   vertical-align: -.05em;
 }
