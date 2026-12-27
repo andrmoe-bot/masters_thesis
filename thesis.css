@@ -34,8 +34,46 @@ body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 f
   border: 1px solid var(--rule);
   border-radius: .4rem;
 }
-#word-progress label { font-weight: bold; }
-#word-progress progress { display: block; width: 100%; accent-color: var(--link); }
+#word-progress-bar {
+  position: relative;
+  height: .8rem;
+  margin: .55rem 0;
+  background: #e5e7eb;
+}
+.word-progress-written,
+.word-progress-gap,
+.word-progress-target { position: absolute; height: 100%; }
+.word-progress-written {
+  left: 0;
+  width: var(--written);
+  background: var(--link);
+}
+.word-progress-gap {
+  left: min(var(--written), var(--target));
+  width: calc(max(var(--written), var(--target)) - min(var(--written), var(--target)));
+  background: #17804b;
+}
+#word-progress-bar[data-behind] .word-progress-gap {
+  background: repeating-linear-gradient(135deg, #f8d68e 0 3px, #a4530d 3px 5px);
+}
+.word-progress-target {
+  height: auto;
+  top: -.2rem;
+  bottom: -.2rem;
+  left: var(--target);
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--text);
+  box-shadow: 0 0 0 1px #fff;
+}
+#word-progress-pace::before {
+  content: "";
+  display: inline-block;
+  height: .8em;
+  border-left: 2px solid var(--text);
+  margin-right: .4em;
+  vertical-align: -.05em;
+}
 #word-progress p { margin: .25rem 0 0; color: var(--muted); text-align: left; }
 @media print { #word-progress { display: none; } }
 
