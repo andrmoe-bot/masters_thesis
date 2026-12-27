@@ -29,6 +29,16 @@ html { font: 11pt/1.5 Georgia, "Times New Roman", serif; color: var(--text); bac
 body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 figure table; }
 @media print { body { max-width: none; margin: 0; padding: 0; } }
 
+#word-progress {
+  padding: .75rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+}
+#word-progress label { font-weight: bold; }
+#word-progress progress { display: block; width: 100%; accent-color: var(--link); }
+#word-progress p { margin: .25rem 0 0; color: var(--muted); text-align: left; }
+@media print { #word-progress { display: none; } }
+
 /* Title block */
 header { text-align: center; margin-bottom: 3rem; }
 header h1 { font-size: 20pt; margin-bottom: .5rem; }

@@ -4,15 +4,22 @@
     <meta charset="UTF-8">
     <title>Automatic Reproducibility Assessment</title>
     <link rel="stylesheet" href="thesis.css">
+    <script src="word-progress.js" defer></script>
     <script src="refs.js" defer></script>
 </head>
 <body>
+    <aside id="word-progress" aria-label="Thesis writing progress" data-start="2026-12-21T00:00:00+01:00" hidden>
+        <label for="word-progress-bar" id="word-progress-count"></label>
+        <progress id="word-progress-bar" max="40000" value="0"></progress>
+        <p id="word-progress-pace"></p>
+    </aside>
     <header>
         <h1>Automatic Reproducibility Assessment</h1>
         <p>Andreas Moe</p>
         <p>2026</p>
     </header>
     
+    <main id="thesis-draft">
     <h2>Introduction</h2>
     <p>
         Reproducibility is important for the advancement of science, but attempting to reproduce past results is a labor-intensive process without much reward for scientists.
@@ -78,6 +85,8 @@
         
     </p>
     
+    </main>
+
     <h2>Plan</h2>
     <p>Project must be done within 20 weeks</p>
     <del>
@@ -125,7 +134,7 @@
         <li>Full run for 1 paper</li>
         <li>Write 5000 words</li>
     </ul>
-    <h2>Final deadline: 2027-02-25, 14:00</h2>
+    <h2>Final deadline: <time id="thesis-deadline" datetime="2027-02-25T14:00:00+01:00">2027-02-25, 14:00</time></h2>
 
     <section id="references" data-nocite="all">
         <h2 class="nonum">References</h2>
