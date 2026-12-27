@@ -55,12 +55,9 @@ body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 f
 }
 #word-progress-bar[data-on-pace] .word-progress-gap { display: none; }
 .word-progress-target {
-  height: auto;
-  top: -.2rem;
-  bottom: -.2rem;
-  left: var(--target);
+  top: 0;
+  left: clamp(0px, calc(var(--target) - .5px), calc(100% - 1px));
   width: 1px;
-  transform: translateX(-50%);
   background: var(--text);
 }
 #word-progress-pace::before {
