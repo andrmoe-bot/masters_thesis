@@ -40,14 +40,8 @@ body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 f
   margin: .55rem 0;
   background: #e5e7eb;
 }
-.word-progress-written,
 .word-progress-gap,
 .word-progress-target { position: absolute; height: 100%; }
-.word-progress-written {
-  left: 0;
-  width: var(--written);
-  background: var(--link);
-}
 .word-progress-gap {
   left: min(var(--written), var(--target));
   width: calc(max(var(--written), var(--target)) - min(var(--written), var(--target)));
