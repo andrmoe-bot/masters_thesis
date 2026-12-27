@@ -45,7 +45,7 @@
         </p>
         <p>
             In the case of the code repair agent, this means that it's not the agent's task to vouch that the repair is correct, bug free, or representative of the paper.
-            It's job is to do the trial and error work to make the code run. The assessment agent shouldn't need to trust the code repair agent. 
+            Its job is to do the trial and error work to make the code run. The assessment agent shouldn't need to trust the code repair agent. 
             It only needs to trust that the research artifacts were made with the script from that the code repair agent submitted, 
             and this can be done with human-written software.
         </p>
@@ -56,10 +56,10 @@
             then it can assess the resulting artifact. It doesn't need to know if the experiment was run after or before its go-ahead signal.
         </p>
         <p>
-            The code repair agent is planned to be implemented with codex, using an open-weight model. Its prompt and source code can be found in the appendix.
+            The code repair agent is planned to be implemented with <a href="#codex"></a>, using an open-weight model. Its prompt and source code can be found in the appendix.
         </p>
         <p>
-            The system is evaluation dataset contains ...
+            The system's evaluation dataset contains ...
         </p>
 
     <h2>Use of AI tools</h2>
@@ -80,6 +80,7 @@
     
     <h2>Plan</h2>
     <p>Project must be done within 20 weeks</p>
+    <del>
     <h3>Dataset curation</h3>
     <p>Decide on which papers I wish to test the system on. - 1 week</p>
     <h3>Dataset preprocessing</h3>
@@ -87,14 +88,16 @@
         <li>Matching papers and code repos - 1 day</li>
         <li>Structured metadata - 1 day</li>
     </ul>
-    <h3>Architecture of the system</h3>
+    </del>
+    <del><h3>Architecture of the system</h3>
     <ul>
-        <li><del>Reproducible environment - 1 week</del></li>
+        <li>Reproducible environment - 1 week</li>
         <li>Hardware requirements and external dependencies - 1 week (optional)</li>
-        <li><del>Artifact format - 1 week</del></li>
+        <li>Artifact format - 1 week</li>
         <li>LLM logs - 1 day (optional)</li>
         <li>Model choice - 1 day</li>
     </ul>
+    </del>
     <h3>Prompt engineering</h3>
     <p>1 week</p>
     <h3>Proof of concept run: Deadline 2026-11-23</h3>
@@ -108,6 +111,20 @@
     <h3>Writeup</h3>
     <p>Done in parallell with the full run - 10 weeks</p>
 
+    <h2>Revised Plan</h2>
+    <h3>Week 52</h3>
+    <ul>
+        <li>Set up aws account</li>
+        <li>Set up VM</li>
+        <li>Set up agent harness</li>
+        <li>Write 5000 words</li>
+    </ul>
+    <h3>Week 53</h3>
+    <ul>
+        <li>Draft of method section</li>
+        <li>Full run for 1 paper</li>
+        <li>Write 5000 words</li>
+    </ul>
     <h2>Final deadline: 2027-02-25, 14:00</h2>
 
     <section id="references" data-nocite="all">
