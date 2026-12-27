@@ -8,10 +8,14 @@
     <script src="refs.js" defer></script>
 </head>
 <body>
-    <aside id="word-progress" aria-label="Thesis writing progress" data-start="2026-12-21T00:00:00+01:00" hidden>
-        <label for="word-progress-bar" id="word-progress-count"></label>
-        <progress id="word-progress-bar" max="40000" value="0"></progress>
+    <aside id="word-progress" aria-label="Thesis writing progress" data-start="2026-12-27T00:00:00+01:00" data-goal="40000" hidden>
+        <strong id="word-progress-count"></strong>
+        <div id="word-progress-bar" aria-hidden="true">
+            <span class="word-progress-gap"></span>
+            <span class="word-progress-target"></span>
+        </div>
         <p id="word-progress-pace"></p>
+        <p id="word-progress-daily"></p>
     </aside>
     <header>
         <h1>Automatic Reproducibility Assessment</h1>
