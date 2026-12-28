@@ -29,6 +29,48 @@ html { font: 11pt/1.5 Georgia, "Times New Roman", serif; color: var(--text); bac
 body { max-width: 160mm; margin: 2rem auto; padding: 0 1rem; counter-reset: h2 figure table; }
 @media print { body { max-width: none; margin: 0; padding: 0; } }
 
+#word-progress {
+  padding: .75rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+}
+#word-progress-bar {
+  position: relative;
+  height: .8rem;
+  margin: .55rem 0;
+  background: #e5e7eb;
+}
+.word-progress-gap,
+.word-progress-target { position: absolute; height: 100%; }
+.word-progress-gap {
+  left: var(--target);
+  width: max(4px, calc(var(--written) - var(--target)));
+  background: #17804b;
+}
+#word-progress-bar[data-behind] .word-progress-gap {
+  left: auto;
+  right: calc(100% - var(--target));
+  width: max(4px, calc(var(--target) - var(--written)));
+  background: repeating-linear-gradient(135deg, #f8d68e 0 3px, #a4530d 3px 5px);
+}
+#word-progress-bar[data-on-pace] .word-progress-gap { display: none; }
+.word-progress-target {
+  top: 0;
+  left: clamp(0px, calc(var(--target) - .5px), calc(100% - 1px));
+  width: 1px;
+  background: var(--text);
+}
+#word-progress-pace::before {
+  content: "";
+  display: inline-block;
+  height: .8em;
+  border-left: 1px solid var(--text);
+  margin-right: .4em;
+  vertical-align: -.05em;
+}
+#word-progress p { margin: .25rem 0 0; color: var(--muted); text-align: left; }
+@media print { #word-progress { display: none; } }
+
 /* Title block */
 header { text-align: center; margin-bottom: 3rem; }
 header h1 { font-size: 20pt; margin-bottom: .5rem; }
