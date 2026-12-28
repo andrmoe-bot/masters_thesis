@@ -35,6 +35,7 @@ def get_repair_tasks(csv_file: Path) -> Generator[tuple[str, str], None, None]:
 
 def main() -> int:
     base_path = Path.home() / 'paper_repair'
+    subprocess.run(['docker', '--version'], check=True)  # Exception gets raised if docker is not installed
     for pdf_url, git_url in get_repair_tasks(Path(__file__).parent / 'repro_targets.csv'):
         name = git_url.split('/')[-1].replace('.git', '')
         prep_repair(name, pdf_url, git_url, base_path)
