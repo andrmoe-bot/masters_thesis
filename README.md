@@ -55,3 +55,13 @@ Thesis:
 The thesis is `autoreproduce.html`. `refs.js` renders the reference list from `references.bib`, so the page must be served over HTTP to show references: run `python -m http.server` and open http://localhost:8000/autoreproduce.html.
 
 To add a reference, append its BibTeX to `references.bib` (arXiv: `curl https://arxiv.org/bibtex/<id>`, DOI: `curl -LH "Accept: application/x-bibtex" https://doi.org/<doi>`), give it a short key, and cite it with `<a href="#key"></a>`.
+
+### Reproduction cost estimates
+
+The fixed instance is `g6.16xlarge` at $3.3968 per hour. Its 32 physical CPU cores cover the core-count sweep, and its 24 GB NVIDIA L4 covers the selected CUDA workloads. It is the lowest-priced shared configuration screened that meets those requirements. Each paper gets its own run. [AWS G6 specifications](https://aws.amazon.com/ec2/instance-types/g6/) · [G6 On-Demand rates](https://onicost.com/en/cloud-prices/aws/family/g6/)
+
+The four cost fields are planning estimates in USD for Linux On-Demand EC2 compute in `us-east-1`. Each bound multiplies an estimated elapsed time by the hourly rate. Both scenarios use the same elapsed-time range where no instance-specific timing is available. `Optimal instance` is the lowest estimated full-run cost among the eligible candidates screened for the paper. Blank fields indicate an unavailable estimate. [EC2 pricing](https://aws.amazon.com/ec2/pricing/on-demand/)
+
+The GPU estimates target the full experimental suite. Taylor mode's range uses the paper's reported total of under 24 GPU-hours with allowance for setup and hardware differences. The GenJAX and Neural Simulated Annealing ranges are judgment-based estimates from the released experiment configurations, benchmarks, and available per-experiment timings. All ranges are unmeasured on EC2. [Taylor mode paper](https://arxiv.org/abs/2505.13644) · [GenJAX artifact](https://github.com/femtomc/programmable-vi-pldi-2024) · [Neural Simulated Annealing paper](https://arxiv.org/abs/2203.02201)
+
+The added CPU and GPU ranges use author-reported timings where available and judgment-based ranges for workloads without full-run timings. A paper's cost covers regenerating the reported computational results from the authors' code and available inputs. Replication studies are paired with the code written by the authors of the linked study.
