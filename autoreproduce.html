@@ -70,7 +70,17 @@
             The code repair agent is planned to be implemented with <a href="#codex"></a>, using an open-weight model. Its prompt and source code can be found in the appendix.
         </p>
         <p>
-            The system's evaluation dataset contains ...
+            The paper selection was done with a prompt to codex to find papers that could be done with less than $5 on AWS. 
+            The papers must have public data and must not rely on restricted data, APIs or hardware.
+            The agent was asked to pair links to PDFs and GitHub repos.
+            A challenge with paper selection is to decide which hardware requirements are disqualifying, since we don't have access to all kinds of hardware that are used in research. 
+            We need to decide whether a particular hardware choice is a core part of the research question or merely an arbitrary decision made by the researchers. 
+            In the latter case, we want to test the agent's ability to overcome the differences in available hardware.
+            However, when the hardware is what is being tested, and we don't have access to that hardware, the paper becomes irreproducible.
+        </p>
+        <p>
+            The approach for making the resulting artifact itself reproducible is to create a docker file and an attached docker image of what the agent produced, 
+            which can be run on a separate machine.
         </p>
 
     <h2>Use of AI tools</h2>
