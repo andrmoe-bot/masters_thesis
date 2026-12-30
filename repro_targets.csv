@@ -1,60 +1,61 @@
-https://arxiv.org/pdf/1910.11093,https://github.com/ISosnovik/sesn,~USD 48.29 (g5.xlarge x 48 h; MNIST-scale sweep only; full cost unknown)
-https://arxiv.org/pdf/2406.15742,https://github.com/femtomc/programmable-vi-pldi-2024,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2203.02201,https://github.com/Qualcomm-AI-research/neural-simulated-annealing,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2306.17204,https://github.com/DES-Lab/Learning-Environment-Models-with-Continuous-Stochastic-Dynamics,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2404.16468,https://github.com/dcbr/dualcrl,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2506.09215,https://github.com/agbrothers/pooling,Unknown (full-suite runtime unverified)
-https://papers.neurips.cc/paper_files/paper/2024/file/19f7f755908372efb25826d61959cdf9-Paper-Conference.pdf,https://github.com/proroklab/memory-monoids,Unknown (full-suite runtime unverified)
-https://webspace.science.uu.nl/~telea001/uploads/PAPERS/GDxDR26/paper.pdf,https://github.com/floriangroetschla/gnn-dr,~USD 201.79 (g7e.2xlarge x 60 h; planning allowance for up to 48 h training and evaluation)
-https://arxiv.org/pdf/2603.17631,https://github.com/converseoptimality/RL-Benchmarking,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/1807.05614,https://github.com/maumueller/ann-benchmarks-reproducibility,~USD 51.33 (r7i.2xlarge x 96 h; CPU suite; includes about $0.53 for 1 h g4dn.xlarge)
-https://zenodo.org/records/8173751/files/article.pdf,https://github.com/MLReproHub/SMAE,~USD 150.90 (g5.xlarge x 150 h; projected from reported GPU-hours)
-https://zenodo.org/records/8173755/files/article.pdf,https://github.com/isadrtdinov/grokking-reproduction,~USD 137.85 (g5.xlarge x 125 h; projected from reported GPU-hours; includes about $12.10 for 30 h m7i.2xlarge)
-https://zenodo.org/records/8173692/files/article.pdf,https://github.com/CS-433/ml-project-2-ristrettolearning-2,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Metzner-2017/1.0/article/Metzner-2017.pdf,https://github.com/ReScience-Archives/Metzner-2017,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/8173658/files/article.pdf,https://github.com/matteobrv/repro-homonymy-acl21,~USD 0.40 (m7i.2xlarge x 1 h; 30 min reported plus setup)
-https://zenodo.org/records/4461767/files/article.pdf,https://github.com/c-torre/replication-recanatesi-2015,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/4242943/files/article.pdf,https://github.com/luksurious/faster-teaching,Unknown (full-suite runtime unverified)
-https://github.com/ReScience-Archives/Shifman-2017/raw/master/article/shifman-2017.pdf,https://github.com/ReScience-Archives/Shifman-2017,Unknown (full-suite runtime unverified)
-https://github.com/ReScience-Archives/Maksimov-Albada-Diesmann-2016/raw/master/article/maksimov-albada-diesmann-2016.pdf,https://github.com/ReScience-Archives/Maksimov-Albada-Diesmann-2016,Unknown (full-suite runtime unverified)
-https://github.com/ReScience-Archives/Stachelek-2016/raw/master/article/article.pdf,https://github.com/ReScience-Archives/Stachelek-2016,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2505.18833,https://github.com/Ipouyall/Omega-Regular-Stoch-Cert,~USD 0.81 (m7i.2xlarge x 2 h; includes setup allowance)
-https://madoc.bib.uni-mannheim.de/66334/1/3611479.3611505.pdf,https://github.com/tum-db/indexed-algebra,~USD 1.61 (m7i.2xlarge x 4 h; planning allowance including DBMS setup)
-https://elsman.com/pdf/parreg-pldi23.pdf,https://github.com/diku-dk/mlkit-pldi23-parreg,~USD 19.35 (m7i.16xlarge x 6 h; 20 physical-core sweep plus setup)
-https://arxiv.org/pdf/2201.02944,https://github.com/OpsPAI/ADSketch,Unknown (full-suite runtime unverified)
-https://www.vldb.org/pvldb/vol15/p3989-kipouridis.pdf,https://github.com/kipoujr/no_repetition,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/mlresearch/v323/main/assets/madaleno26b/madaleno26b.pdf,https://github.com/Alex-Markham/repare,~USD 0.81 (m7i.2xlarge x 2 h; includes setup and dataset download)
-https://arxiv.org/pdf/2605.20726,https://github.com/sza919/everywhere-valid-fdp-bounds-in-conformal-inference,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2405.09516,https://github.com/dccsillag/experiments-causal-generalization-bounds,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2411.04098,https://github.com/Flo-Wo/AE-SINDy-C,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2501.17520,https://github.com/AngelReyero/Sobol-CPI,Unknown (full-suite runtime unverified)
-https://maelchaumette.github.io/publication/croquant/CROQuant.pdf,https://github.com/MaelChaumette/croquant-code,Unknown (full-suite runtime unverified)
-https://arxiv.org/pdf/2112.13495v5,https://github.com/lorenzomasoero/MultipleRandomizationDesigns,~USD 0.40 (m7i.2xlarge x 1 h; includes setup allowance)
-https://arxiv.org/pdf/1912.02317,https://github.com/armeehn/no-collision-transportation-maps,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/18400484/files/article.pdf,https://github.com/danperazzo/plass_reproduction,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/16529268/files/article.pdf,https://github.com/Mathilde-Reynes/ReynesAussel2024,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/10371655/files/article.pdf,https://github.com/fbarraquand/supersaturated_coexistence,~USD 5.64 (m7i.2xlarge x 14 h; about 12 h author timings plus setup)
-https://zenodo.org/records/10257800/files/article.pdf,https://github.com/ViniciusLima94/ReScience-Joglekar,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/10255347/files/article.pdf,https://github.com/lbeziaud/mosaic,~USD 3.23 (m7i.16xlarge x 1 h; 20 min simulation and 20 min notebook; 15 parallel jobs)
-https://zenodo.org/records/8173680/files/article.pdf,https://github.com/YasBenAll/fact-ai-project,~USD 35.88 (m7i.2xlarge x 89 h; projection if author-reported 89 h is billed wall time)
-https://zenodo.org/records/8173696/files/article.pdf,https://github.com/do8572/MLDS,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/6574671/files/article.pdf,https://github.com/andrazdeluisa/reproducibility_challenge,~USD 1.61 (m7i.2xlarge x 4 h; planning allowance from laptop run)
-https://zenodo.org/records/6574687/files/article.pdf,https://github.com/AIExL/vav_rc2021,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/7484072/files/article.pdf,https://github.com/LukasWallrich/diversity_abm_replication,~USD 96.77 (m7i.16xlarge x 30 h; 32 physical cores; sweep alone took over 24 h)
-https://zenodo.org/records/6573684/files/article.pdf,https://github.com/thomasMisiek/mixed-coordination-models,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/6546488/files/article.pdf,https://github.com/CoraliePicoche/brownian_bug_fluid,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/5657320/files/article.pdf,https://github.com/tawantayron/RE-Fear-and-extinction-in-a-BA-net-model,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/5379631/files/article.pdf,https://github.com/MathieuBo/PathoSpreading,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/5006005/files/article.pdf,https://github.com/pboesu/replication_candy_1991,~USD 0.40 (m7i.2xlarge x 1 h; includes setup and appendix)
-https://zenodo.org/records/4655870/files/article.pdf,https://github.com/theoboraud/JaegerESN,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/4646680/files/article.pdf,https://github.com/fgeoffroy/-Re-Assortative-matching-and-search,~USD 0.40 (m7i.2xlarge x 1 h; includes setup allowance)
-https://zenodo.org/records/4022518/files/article.pdf,https://github.com/BIO6032/2019_replication_HastingsPowell_1991,~USD 0.40 (m7i.2xlarge x 1 h; includes setup and GIF)
-https://zenodo.org/records/3885793/files/Reproduction_of_Smyth_et_al__1996.pdf,https://github.com/sepehrmn/mahmoudian-2020-rescience,Unknown (full-suite runtime unverified)
-https://zenodo.org/records/3842360/files/article.pdf,https://github.com/mupsh/ReScience_Qian_2014,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Caron-Lessard-Wu-Poisot-2019/master/article/Caron-Lessard-Wu-Poisot-2019.pdf,https://github.com/ReScience-Archives/Caron-Lessard-Wu-Poisot-2019,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Hathway-Goodman-2018/master/article/Hathway-Goodman-2018.pdf,https://github.com/ReScience-Archives/Hathway-Goodman-2018,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Poisot-2018/master/article/Poisot-2018.pdf,https://github.com/ReScience-Archives/Poisot-2018,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Detorakis-2017/master/article/detorakis-2017.pdf,https://github.com/ReScience-Archives/Detorakis-2017,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Diem-2017/master/article/Diem-2017.pdf,https://github.com/ReScience-Archives/Diem-2017,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Stojic-2017/master/article/Stojic-2017.pdf,https://github.com/ReScience-Archives/Stojic-2017,Unknown (full-suite runtime unverified)
-https://raw.githubusercontent.com/ReScience-Archives/Stollmeier-2017/master/article/Stollmeier-2017.pdf,https://github.com/ReScience-Archives/Stollmeier-2017,Unknown (full-suite runtime unverified)
+Paper PDF,Original code,Lower bound (fixed instance),Upper bound (fixed instance),Optimal instance,Lower bound,Upper bound
+https://arxiv.org/pdf/1910.11093,https://github.com/ISosnovik/sesn,,,,,
+https://arxiv.org/pdf/2406.15742,https://github.com/femtomc/programmable-vi-pldi-2024,,,,,
+https://arxiv.org/pdf/2203.02201,https://github.com/Qualcomm-AI-research/neural-simulated-annealing,,,,,
+https://arxiv.org/pdf/2306.17204,https://github.com/DES-Lab/Learning-Environment-Models-with-Continuous-Stochastic-Dynamics,,,,,
+https://arxiv.org/pdf/2404.16468,https://github.com/dcbr/dualcrl,,,,,
+https://arxiv.org/pdf/2506.09215,https://github.com/agbrothers/pooling,,,,,
+https://papers.neurips.cc/paper_files/paper/2024/file/19f7f755908372efb25826d61959cdf9-Paper-Conference.pdf,https://github.com/proroklab/memory-monoids,,,,,
+https://webspace.science.uu.nl/~telea001/uploads/PAPERS/GDxDR26/paper.pdf,https://github.com/floriangroetschla/gnn-dr,298.29,596.60,g7e.2xlarge,121.07,242.15
+https://arxiv.org/pdf/2603.17631,https://github.com/converseoptimality/RL-Benchmarking,,,,,
+https://arxiv.org/pdf/1807.05614,https://github.com/maumueller/ann-benchmarks-reproducibility,596.59,1193.19,g4dn.4xlarge,86.68,173.38
+https://zenodo.org/records/8173751/files/article.pdf,https://github.com/MLReproHub/SMAE,994.32,1864.35,g5.xlarge,120.72,226.35
+https://zenodo.org/records/8173755/files/article.pdf,https://github.com/isadrtdinov/grokking-reproduction,994.32,2071.50,g5.2xlarge,145.44,303.00
+https://zenodo.org/records/8173692/files/article.pdf,https://github.com/CS-433/ml-project-2-ristrettolearning-2,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Metzner-2017/1.0/article/Metzner-2017.pdf,https://github.com/ReScience-Archives/Metzner-2017,,,,,
+https://zenodo.org/records/8173658/files/article.pdf,https://github.com/matteobrv/repro-homonymy-acl21,4.14,16.58,m7i.2xlarge,0.20,0.81
+https://zenodo.org/records/4461767/files/article.pdf,https://github.com/c-torre/replication-recanatesi-2015,,,,,
+https://zenodo.org/records/4242943/files/article.pdf,https://github.com/luksurious/faster-teaching,,,,,
+https://github.com/ReScience-Archives/Shifman-2017/raw/master/article/shifman-2017.pdf,https://github.com/ReScience-Archives/Shifman-2017,,,,,
+https://github.com/ReScience-Archives/Maksimov-Albada-Diesmann-2016/raw/master/article/maksimov-albada-diesmann-2016.pdf,https://github.com/ReScience-Archives/Maksimov-Albada-Diesmann-2016,,,,,
+https://github.com/ReScience-Archives/Stachelek-2016/raw/master/article/article.pdf,https://github.com/ReScience-Archives/Stachelek-2016,,,,,
+https://arxiv.org/pdf/2505.18833,https://github.com/Ipouyall/Omega-Regular-Stoch-Cert,3.31,16.58,m7i.2xlarge,0.16,0.81
+https://madoc.bib.uni-mannheim.de/66334/1/3611479.3611505.pdf,https://github.com/tum-db/indexed-algebra,8.28,49.72,m7i.2xlarge,0.40,2.42
+https://elsman.com/pdf/parreg-pldi23.pdf,https://github.com/diku-dk/mlkit-pldi23-parreg,41.43,74.58,c7i.12xlarge,10.71,19.28
+https://arxiv.org/pdf/2201.02944,https://github.com/OpsPAI/ADSketch,,,,,
+https://www.vldb.org/pvldb/vol15/p3989-kipouridis.pdf,https://github.com/kipoujr/no_repetition,,,,,
+https://raw.githubusercontent.com/mlresearch/v323/main/assets/madaleno26b/madaleno26b.pdf,https://github.com/Alex-Markham/repare,4.14,16.58,m7i.2xlarge,0.20,0.81
+https://arxiv.org/pdf/2605.20726,https://github.com/sza919/everywhere-valid-fdp-bounds-in-conformal-inference,,,,,
+https://arxiv.org/pdf/2405.09516,https://github.com/dccsillag/experiments-causal-generalization-bounds,,,,,
+https://arxiv.org/pdf/2411.04098,https://github.com/Flo-Wo/AE-SINDy-C,,,,,
+https://arxiv.org/pdf/2501.17520,https://github.com/AngelReyero/Sobol-CPI,,,,,
+https://maelchaumette.github.io/publication/croquant/CROQuant.pdf,https://github.com/MaelChaumette/croquant-code,,,,,
+https://arxiv.org/pdf/2112.13495v5,https://github.com/lorenzomasoero/MultipleRandomizationDesigns,1.65,16.58,m7i.large,0.02,0.21
+https://arxiv.org/pdf/1912.02317,https://github.com/armeehn/no-collision-transportation-maps,,,,,
+https://zenodo.org/records/18400484/files/article.pdf,https://github.com/danperazzo/plass_reproduction,,,,,
+https://zenodo.org/records/16529268/files/article.pdf,https://github.com/Mathilde-Reynes/ReynesAussel2024,,,,,
+https://zenodo.org/records/10371655/files/article.pdf,https://github.com/fbarraquand/supersaturated_coexistence,99.43,174.01,m7i.2xlarge,4.83,8.47
+https://zenodo.org/records/10257800/files/article.pdf,https://github.com/ViniciusLima94/ReScience-Joglekar,,,,,
+https://zenodo.org/records/10255347/files/article.pdf,https://github.com/lbeziaud/mosaic,5.55,16.58,m7i.4xlarge,0.54,1.62
+https://zenodo.org/records/8173680/files/article.pdf,https://github.com/YasBenAll/fact-ai-project,497.16,1118.61,m7i.2xlarge,24.19,54.44
+https://zenodo.org/records/8173696/files/article.pdf,https://github.com/do8572/MLDS,,,,,
+https://zenodo.org/records/6574671/files/article.pdf,https://github.com/andrazdeluisa/reproducibility_challenge,16.57,49.72,m7i.2xlarge,0.80,2.42
+https://zenodo.org/records/6574687/files/article.pdf,https://github.com/AIExL/vav_rc2021,,,,,
+https://zenodo.org/records/7484072/files/article.pdf,https://github.com/LukasWallrich/diversity_abm_replication,198.86,397.73,m7i.16xlarge,77.41,154.83
+https://zenodo.org/records/6573684/files/article.pdf,https://github.com/thomasMisiek/mixed-coordination-models,,,,,
+https://zenodo.org/records/6546488/files/article.pdf,https://github.com/CoraliePicoche/brownian_bug_fluid,,,,,
+https://zenodo.org/records/5657320/files/article.pdf,https://github.com/tawantayron/RE-Fear-and-extinction-in-a-BA-net-model,,,,,
+https://zenodo.org/records/5379631/files/article.pdf,https://github.com/MathieuBo/PathoSpreading,,,,,
+https://zenodo.org/records/5006005/files/article.pdf,https://github.com/pboesu/replication_candy_1991,2.07,8.29,m7i.large,0.02,0.11
+https://zenodo.org/records/4655870/files/article.pdf,https://github.com/theoboraud/JaegerESN,,,,,
+https://zenodo.org/records/4646680/files/article.pdf,https://github.com/fgeoffroy/-Re-Assortative-matching-and-search,0.08,4.15,m7i.large,0.00,0.06
+https://zenodo.org/records/4022518/files/article.pdf,https://github.com/BIO6032/2019_replication_HastingsPowell_1991,2.07,8.29,m7i.large,0.02,0.11
+https://zenodo.org/records/3885793/files/Reproduction_of_Smyth_et_al__1996.pdf,https://github.com/sepehrmn/mahmoudian-2020-rescience,,,,,
+https://zenodo.org/records/3842360/files/article.pdf,https://github.com/mupsh/ReScience_Qian_2014,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Caron-Lessard-Wu-Poisot-2019/master/article/Caron-Lessard-Wu-Poisot-2019.pdf,https://github.com/ReScience-Archives/Caron-Lessard-Wu-Poisot-2019,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Hathway-Goodman-2018/master/article/Hathway-Goodman-2018.pdf,https://github.com/ReScience-Archives/Hathway-Goodman-2018,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Poisot-2018/master/article/Poisot-2018.pdf,https://github.com/ReScience-Archives/Poisot-2018,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Detorakis-2017/master/article/detorakis-2017.pdf,https://github.com/ReScience-Archives/Detorakis-2017,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Diem-2017/master/article/Diem-2017.pdf,https://github.com/ReScience-Archives/Diem-2017,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Stojic-2017/master/article/Stojic-2017.pdf,https://github.com/ReScience-Archives/Stojic-2017,,,,,
+https://raw.githubusercontent.com/ReScience-Archives/Stollmeier-2017/master/article/Stollmeier-2017.pdf,https://github.com/ReScience-Archives/Stollmeier-2017,,,,,

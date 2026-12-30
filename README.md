@@ -55,3 +55,9 @@ Thesis:
 The thesis is `autoreproduce.html`. `refs.js` renders the reference list from `references.bib`, so the page must be served over HTTP to show references: run `python -m http.server` and open http://localhost:8000/autoreproduce.html.
 
 To add a reference, append its BibTeX to `references.bib` (arXiv: `curl https://arxiv.org/bibtex/<id>`, DOI: `curl -LH "Accept: application/x-bibtex" https://doi.org/<doi>`), give it a short key, and cite it with `<a href="#key"></a>`.
+
+### Reproduction cost estimates
+
+The fixed instance in `repro_targets.csv` is `g7e.12xlarge` at $8.286 per hour. It is the lowest-priced shared option screened that supports both the 20-physical-core benchmark sweep and the 80 GiB GPU memory reference configuration. Each paper gets its own run on that instance type. [AWS instance specifications](https://aws.amazon.com/ec2/instance-types/g7e/) · [Fixed instance price](https://instances.aunomay.com/aws/ec2/g7e.12xlarge)
+
+The four cost fields are estimated EC2 compute costs in USD for Linux On-Demand in `us-east-1`. Each pair uses a planning range for elapsed time based on the paper or artifact and an allowance for runtime uncertainty. The same elapsed-time range is used for both instance scenarios until measurements are available. Under that model, `Optimal instance` is the lowest-hourly-cost eligible instance among the candidates evaluated for that paper. Faster instances may change the ranking in practice. Blank fields indicate that a full-run estimate is unavailable. [EC2 pricing](https://aws.amazon.com/ec2/pricing/on-demand/)

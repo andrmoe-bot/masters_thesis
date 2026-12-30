@@ -30,7 +30,9 @@ def start_agent(name: str, base_path: Path) -> None:
     
 def get_repair_tasks(csv_file: Path) -> Generator[tuple[str, str], None, None]:
     with open(csv_file, 'r', newline='') as f:
-        for row in csv.reader(f):
+        for index, row in enumerate(csv.reader(f)):
+            if index == 0 and row[:2] == ['Paper PDF', 'Original code']:
+                continue
             yield row[0], row[1]
 
 def main() -> int:
