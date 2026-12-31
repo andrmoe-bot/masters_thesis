@@ -56,6 +56,8 @@ The thesis is `autoreproduce.html`. `refs.js` renders the reference list from `r
 
 To add a reference, append its BibTeX to `references.bib` (arXiv: `curl https://arxiv.org/bibtex/<id>`, DOI: `curl -LH "Accept: application/x-bibtex" https://doi.org/<doi>`), give it a short key, and cite it with `<a href="#key"></a>`.
 
+To add an endnote, place `<sup><a id="fnref-2" href="#fn-2" aria-label="Note 2">2</a></sup>` after the punctuation in the text. In the Notes list before References, add `<li id="fn-2">Your note. <a href="#fnref-2" aria-label="Back to note 2 in the text">↩</a></li>`. Keep the marker numbers and IDs in sync with the order of the list.
+
 ### Reproduction cost estimates
 
 The fixed instance is `g6.16xlarge` at $3.3968 per hour. Its 32 physical CPU cores cover the core-count sweep, and its 24 GB NVIDIA L4 covers the selected CUDA workloads. It is the lowest-priced shared configuration screened that meets those requirements. Each paper gets its own run. [AWS G6 specifications](https://aws.amazon.com/ec2/instance-types/g6/) · [G6 On-Demand rates](https://onicost.com/en/cloud-prices/aws/family/g6/)
