@@ -114,8 +114,7 @@ th, td { padding: .3em .8em; text-align: left; }
 #references li { margin-bottom: .4em; }
 #references li:target { background: #fff3b0; }
 a.cite { color: inherit; }
-.cite-number { color: #385778; white-space: nowrap; }
-@media print { .cite-number { color: inherit; } }
+.cite-number { font-weight: bold; white-space: nowrap; }
 a.cite:hover, a.cite:focus-visible { text-decoration: underline; }
 .cite-missing { color: #c00; }
 
