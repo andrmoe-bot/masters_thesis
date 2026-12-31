@@ -54,7 +54,7 @@ Thesis:
 
 The thesis is `autoreproduce.html`. `refs.js` renders the reference list from `references.bib`, so the page must be served over HTTP to show references: run `python -m http.server` and open http://localhost:8000/autoreproduce.html.
 
-To add a reference, append its BibTeX to `references.bib` (arXiv: `curl https://arxiv.org/bibtex/<id>`, DOI: `curl -LH "Accept: application/x-bibtex" https://doi.org/<doi>`), give it a short key, and cite it with `<a href="#key">Author, et al. 1993</a>`. The script appends the matching number from the References list, for example “Author, et al. 1993[1]”. Leave the link text empty to generate an author–year label from BibTeX.
+To add a reference, append its BibTeX to `references.bib` (arXiv: `curl https://arxiv.org/bibtex/<id>`, DOI: `curl -LH "Accept: application/x-bibtex" https://doi.org/<doi>`), give it a short key, and cite it with `<a href="#key">Author, et al. 1993</a>`. The script appends the matching number from the References list, for example “Author, et al. 1993 [1]”. Leave the link text empty to generate an author–year label from BibTeX.
 
 To add an endnote, place `<sup><a id="fnref-2" href="#fn-2" aria-label="Note 2">2</a></sup>` after the punctuation in the text. In the Notes list before References, add `<li id="fn-2">Your note. <a href="#fnref-2" aria-label="Back to note 2 in the text">↩</a></li>`. Keep the marker numbers and IDs in sync with the order of the list.
 
