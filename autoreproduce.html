@@ -30,9 +30,9 @@
         labor-intensive process without much reward for scientists.
         LLMs are a promising option to partially or fully automating this. Previous work has ...
     </p>
-    <h2>Background</h2>
+    <h2>Background<sup><a id="fnref-1" href="#fn-1">1</a></sup></p></h2>
     <p>
-        Trisovic et al.[1] examined more than 2000 replication datasets, 
+        <a href="trisovic2021"></a> examined more than 2000 replication datasets, 
         and found that 74% of files crashed on initial execution. 
         Even after code cleaning, 56% crashed. This means that, currently, 
         significant work is needed in order to reproduce computational research, 
@@ -42,25 +42,31 @@
         This means that these details can only be found in the associated code, 
         preventing the reader from developing a full understanding of the experiment. 
         It’s therefore desirable that an experiment should be reproducible based only on the paper. 
-        Edward Raff[2] tried to replicate 255 papers this way, and was able to replicate 162 of them (63.5%), 
+        <a href="raff2019"></a> tried to replicate 255 papers this way, and was able to replicate 162 of them (63.5%), 
         where replication was defined as confirming more than 75% of the claims in the paper. 
         An important aspect of judging whether a paper has been reproduced, is to decide whether a non-identical result leads to the same conclusion. 
         This is very common in ML, because most algorithms have a non-deterministic element. 
-        Raff[2], for example, uses an order-of-magnitude threshold for claimed improvements (i.e. the paper claims 700x faster, but reproducer sees 300x).
+        <a href="raff2019"></a>, for example, uses an order-of-magnitude threshold for claimed improvements (i.e. the paper claims 700x faster, but reproducer sees 300x).
         
-        Gundersen 2021[3] lays out four reproducibility types that categorize distinctions like these:
+        <a href="#gundersen2021"></a> lays out four reproducibility types that categorize distinctions like these:
         
         R1: Only the textual description of the experiment and raw data is provided.
         
-          This includes the reproductions in Raff 2019[2].
+          This includes the reproductions in <a href="raff2019"></a>.
         
         R2: The code for the experiment is provided in addition to the textual descriptions.
         
-          This includes the reproductions done in Trisovic et al.[1].
+          This includes the reproductions done in <a href="trisovic2021"></a>.
         
         R3: Adds data from the experiment to R1, possibly including the outcome data.
         R4: Gives the reproducers the description, code and experimental data.
-        This is combined with three degrees of reproducibility: Outcome reproducible, Analysis reproducible, Interpretation reproducible. The type and degree can then be combined to describe both the starting point and reproducibility threshold for a reproducibility study. For example, Raff 2019[2] starts with only the paper and raw data, and compares the outcome against the results from the paper. This could be ”outcome reproducible”, but my interpretation of Gundersen 2021[3] is that the outcome must be identical for this to be the case. Nor do the evaluations assess ”analysis reproducibility”, because I interpret this to mean that something like a statistical test is done, and that is not what is done in the provided examples in Raff 2019[2]. Therefore, I will class this as ”interpretation reproducible”, and R1 since they start with the paper only. The abbreviation is therefore IR1.
+        This is combined with three degrees of reproducibility: Outcome reproducible, Analysis reproducible, Interpretation reproducible. 
+        The type and degree can then be combined to describe both the starting point and reproducibility threshold for a reproducibility study. 
+        For example, <a href="raff2019"></a> starts with only the paper and raw data, and compares the outcome against the results from the paper. 
+        This could be ”outcome reproducible”, but my interpretation of <a href="#gundersen2021"></a> is that the outcome must be identical for this to be the case. 
+        Nor do the evaluations assess ”analysis reproducibility”, because I interpret this to mean that something like a statistical test is done, 
+        and that is not what is done in the provided examples in <a href="raff2019"></a>. 
+        Therefore, I will class this as ”interpretation reproducible”, and R1 since they start with the paper only. The abbreviation is therefore IR1.
     </p>
     <h2>Method</h2>
         <p>
