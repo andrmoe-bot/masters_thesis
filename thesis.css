@@ -115,6 +115,7 @@ th, td { padding: .3em .8em; text-align: left; }
 #references li:target { background: #fff3b0; }
 a.cite { color: inherit; }
 a.cite:hover, a.cite:focus-visible { text-decoration: underline; }
+@media screen { .cite-number { color: var(--link); } }
 .cite-missing { color: #c00; }
 
 .page-break { break-before: page; }
