@@ -230,10 +230,7 @@
     for (const { link, entry } of citations) {
       link.classList.add("cite");
       if (!link.textContent.trim()) link.textContent = citeText(entry);
-      const number = document.createElement("span");
-      number.className = "cite-number";
-      number.textContent = `[${numbers.get(entry.key)}]`;
-      link.append(number);
+      link.append(`\u00a0[${numbers.get(entry.key)}]`);
     }
 
     // The list did not exist when the browser first tried to scroll to #key.
