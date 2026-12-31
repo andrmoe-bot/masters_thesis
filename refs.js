@@ -2,7 +2,7 @@
  *
  *   <a href="#key"></a>         citation; empty text is filled with "Surname 2026",
  *                               "A and B 2026" or "A et al. 2026"
- *   <a href="#key">text</a>     citation with your own text
+ *   <a href="#key">text</a>     citation with your own text, followed by [number]
  *   data-nocite="all"           on #references: list every entry, not just cited ones
  *
  * Links to keys that are neither in the .bib nor an id in the page get class
@@ -15,7 +15,7 @@
   // --- BibTeX parsing ----------------------------------------------------
 
   function parseBib(src) {
-    const entries = {};
+    const entries = Object.create(null);
     let i = 0;
     while ((i = src.indexOf("@", i)) !== -1) {
       const m = /^@(\w+)\s*[{(]/.exec(src.slice(i));
@@ -205,14 +205,14 @@
       return;
     }
 
+    const citations = [];
     const cited = new Set();
     for (const a of document.querySelectorAll('a[href^="#"]')) {
       const key = decodeURIComponent(a.getAttribute("href").slice(1));
       const e = entries[key];
       if (e) {
         cited.add(key);
-        a.classList.add("cite");
-        if (!a.textContent.trim()) a.textContent = citeText(e);
+        citations.push({ link: a, entry: e });
       } else if (key && !document.getElementById(key)) {
         a.classList.add("cite-missing");
         if (!a.textContent.trim()) a.textContent = `[${key}?]`;
@@ -221,10 +221,17 @@
     }
 
     const shown = section.dataset.nocite === "all" ? Object.keys(entries) : [...cited];
-    list.innerHTML = shown.map(k => entries[k])
-      .sort((x, y) => sortKey(x).localeCompare(sortKey(y)))
-      .map(e => `<li id="${esc(e.key)}">${formatEntry(e)}</li>`)
+    const ordered = shown.map(k => entries[k])
+      .sort((x, y) => sortKey(x).localeCompare(sortKey(y)));
+    const numbers = new Map(ordered.map((e, index) => [e.key, index + 1]));
+    list.innerHTML = ordered.map(e => `<li id="${esc(e.key)}">${formatEntry(e)}</li>`)
       .join("\n");
+
+    for (const { link, entry } of citations) {
+      link.classList.add("cite");
+      if (!link.textContent.trim()) link.textContent = citeText(entry);
+      link.append(`[${numbers.get(entry.key)}]`);
+    }
 
     // The list did not exist when the browser first tried to scroll to #key.
     if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
